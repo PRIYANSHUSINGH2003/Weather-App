@@ -1,7 +1,7 @@
 const options = {
     method: 'GET',
     headers: {
-        'X-RapidAPI-Key': 'af7438ad21msh5f189f6f9a505e3p11f439jsn1de2bebb1776',
+        'X-RapidAPI-Key': 'YOUR_RAPIDAPI_KEY',
         'X-RapidAPI-Host': 'weather-by-api-ninjas.p.rapidapi.com'
     }
 };
